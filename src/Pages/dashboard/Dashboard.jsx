@@ -25,6 +25,7 @@ export default function Dashboard() {
 
     return (
         <>
+            return <Charts cat={cat} exp={exp} bdg={bdg} />
         </>
     )
 }
